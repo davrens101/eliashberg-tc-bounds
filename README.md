@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eliashberg-tc-bounds; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24270482>
+
 # Sharp bounds on the Eliashberg critical temperature
 Research record: [Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures](https://supermatics.io/research/eliashberg-bounds).
 
