@@ -1,11 +1,20 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eliashberg-tc-bounds; archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24270482>
-
 # Sharp bounds on the Eliashberg critical temperature
-Research record: [Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures](https://supermatics.io/research/eliashberg-bounds).
 
-This supplement accompanies D. Rens, “Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling–Altshuler–Yuzbashyan conjectures” ([arXiv:2611.20496](https://arxiv.org/abs/2611.20496)). Lean formalizes the finite-dimensional core. Two independent calculations certify the Einstein inequality in Appendix A, one in Arb ball arithmetic and the other over the rationals. The archived supplement is [10.5281/zenodo.24270482](https://doi.org/10.5281/zenodo.24270482).
+For phonon-mediated Eliashberg theory, the paper proves sharp critical-temperature bounds and that an Einstein mode maximizes the critical temperature at fixed coupling and second spectral moment.
+
+**Preprint, sole author, not peer reviewed.** Lean covers only the finite-dimensional core.
+
+[Paper (arXiv)](https://arxiv.org/abs/2611.20496) | [Supplement (Zenodo)](https://doi.org/10.5281/zenodo.24270482)
+
+## Verify it
+
+With Python 3.11 or later, `numpy` and `python-flint==0.9.0`, from `certificates/`:
+
+```sh
+python verify_rational.py
+```
+
+See [Certificates](#certificates) for the independent Arb check and [Lean](#lean) for the formalized core.
 
 ## Contents
 
