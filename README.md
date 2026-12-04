@@ -2,7 +2,7 @@
 
 For phonon-mediated Eliashberg theory, the paper proves sharp critical-temperature bounds and that an Einstein mode maximizes the critical temperature at fixed coupling and second spectral moment.
 
-**Preprint, sole author, not peer reviewed.** Lean covers only the finite-dimensional core.
+**Preprint, sole author, not peer reviewed.** Lean covers the finite core only.
 
 [Paper (arXiv)](https://arxiv.org/abs/2611.20496) | [Supplement (Zenodo)](https://doi.org/10.5281/zenodo.24270482)
 
@@ -72,3 +72,5 @@ The code, Lean sources, data and documentation in this supplement are released u
 For citation, see the associated records: [Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures](https://doi.org/10.48550/arXiv.2611.20496); [Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts](https://doi.org/10.5281/zenodo.24270482).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
+
+Davis Rens is the sole author. AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
